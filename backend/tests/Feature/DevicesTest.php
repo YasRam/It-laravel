@@ -124,6 +124,9 @@ class DevicesTest extends TestCase
         $this->postJson('/api/decommission-requests', ['device_id' => $device->id])->assertStatus(400);
         $this->patchJson("/api/devices/{$device->id}/decommission")->assertStatus(403);
 
+        // Another person signs in: new session, no cached user.
+        session()->flush();
+        $this->app['auth']->forgetGuards();
         $this->actingAs($this->admin(), 'web');
         $this->patchJson("/api/devices/{$device->id}/decommission", ['technical_condition' => 'Dead'])
             ->assertOk()->assertJsonPath('type', 'pc')->assertJsonPath('technical_condition', 'Dead');

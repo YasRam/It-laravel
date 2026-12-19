@@ -22,6 +22,9 @@ class User extends Authenticatable
 
     protected $hidden = ['password', 'remember_token'];
 
+    // Same as the column defaults, so a new model has them before it is reloaded.
+    protected $attributes = ['is_admin' => false, 'active' => true, 'must_change_password' => false, 'failed_logins' => 0];
+
     /** Access for the current request (see App\Support\Access). */
     public ?array $accessCache = null;
 

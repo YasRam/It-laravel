@@ -1865,3 +1865,6 @@ body, [dir='rtl'] body, .App, [dir='rtl'] .App { font-family: var(--font); color
 .requests-table td:last-child { white-space: nowrap; }
 .requests-table .delete-btn-small { min-height: 36px; padding: 0.25rem 0.75rem; font-size: 0.875rem; }
 .requests-table .add-btn, .requests-table .cancel-btn { min-height: 36px; padding: 0.25rem 0.875rem; }
+
+/* Side menu items are links (Next.js routes). */
+.side-nav a.tab-btn { text-decoration: none; }
