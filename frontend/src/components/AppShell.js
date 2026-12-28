@@ -11,6 +11,7 @@ import ErrorAlert from './ErrorAlert';
 import LoadingState from './LoadingState';
 import ChangePassword from './ChangePassword';
 import Toast from './Toast';
+import PageGuide from './PageGuide';
 
 // Sections of the app. `allowed` only hides links and pages; the API checks every request.
 export const SECTIONS = [
@@ -140,6 +141,7 @@ export default function AppShell({ children }) {
             </button>
             {current && <span className="topbar-chip" aria-hidden="true"><NavIcon name={current.icon} /></span>}
             <h1 className="topbar-title">{current ? t(current.label) : ''}</h1>
+            <PageGuide userId={user.id} page={current && pageAllowed ? current.path : null} pages={allowedSections.map((s) => s.path)} />
           </header>
 
           <div className="todo-container">
