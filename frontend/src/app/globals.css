@@ -1868,3 +1868,28 @@ body, [dir='rtl'] body, .App, [dir='rtl'] .App { font-family: var(--font); color
 
 /* Side menu items are links (Next.js routes). */
 .side-nav a.tab-btn { text-decoration: none; }
+
+/* Page guide: help button in the top bar and its menu. */
+.help-menu-wrap { position: relative; margin-inline-start: auto; }
+.help-btn {
+  width: 36px; height: 36px; border-radius: 50%;
+  border: 1px solid var(--border, #d0d7e2); background: #fff;
+  font-weight: 700; font-size: 1rem; cursor: pointer; color: inherit;
+}
+.help-btn:hover, .help-btn[aria-expanded="true"] { background: #eef3fb; }
+.help-menu {
+  position: absolute; inset-inline-end: 0; top: calc(100% + 6px); z-index: 50;
+  min-width: 220px; padding: 6px; border-radius: 10px; background: #fff;
+  border: 1px solid var(--border, #d0d7e2); box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+  display: flex; flex-direction: column;
+}
+.help-menu button {
+  text-align: start; padding: 10px 12px; border: 0; border-radius: 6px;
+  background: none; font: inherit; cursor: pointer; color: inherit;
+}
+.help-menu button:hover:not(:disabled) { background: #eef3fb; }
+.help-menu button:disabled { opacity: 0.5; cursor: default; }
+.driver-popover.page-guide { font-family: inherit; }
+.driver-popover.page-guide-rtl { direction: rtl; text-align: right; }
+.driver-popover.page-guide-rtl .driver-popover-close-btn { right: auto; left: 0; }
+.driver-popover.page-guide .driver-popover-title { font-size: 1.05rem; }
