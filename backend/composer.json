@@ -1,13 +1,21 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "yasram/management-api",
+    "name": "tutelalabs/management-api",
     "type": "project",
     "description": "Management API (Laravel): devices, locations, users and permissions per location.",
+    "homepage": "https://tutelalabs.ai/",
+    "authors": [
+        {
+            "name": "Tutela Laboratories for Applied Artificial Intelligence Research",
+            "email": "support@tutelalabs.com",
+            "homepage": "https://tutelalabs.ai/"
+        }
+    ],
     "keywords": [
         "laravel",
         "management"
     ],
-    "license": "MIT",
+    "license": "proprietary",
     "require": {
         "php": "^8.2",
         "laravel/framework": "^12.0",

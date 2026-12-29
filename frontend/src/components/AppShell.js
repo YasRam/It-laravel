@@ -12,6 +12,7 @@ import LoadingState from './LoadingState';
 import ChangePassword from './ChangePassword';
 import Toast from './Toast';
 import PageGuide from './PageGuide';
+import CompanyCredit from './CompanyCredit';
 
 // Sections of the app. `allowed` only hides links and pages; the API checks every request.
 export const SECTIONS = [
@@ -123,6 +124,7 @@ export default function AppShell({ children }) {
             <button type="button" className="sidebar-action" data-action="logout" onClick={logout}>
               {t('app.logout')}
             </button>
+            <CompanyCredit />
           </div>
         </aside>
         {menuOpen && <button type="button" className="sidebar-backdrop" aria-label={t('common.close')} onClick={() => setMenuOpen(false)} />}

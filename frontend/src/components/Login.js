@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { useI18n } from '../i18n';
 import { forgotPassword, resetPassword } from '../api/authApi';
 import LanguageSwitcher from './LanguageSwitcher';
+import CompanyCredit from './CompanyCredit';
 
 const readResetToken = () => new URLSearchParams(window.location.search).get('reset') || '';
 // The reset link also names the account's e-mail (Laravel keeps reset tokens per e-mail).
@@ -141,6 +142,7 @@ function Login({ onLogin, error, onClearError }) {
         )}
         </>
         )}
+        <CompanyCredit />
       </div>
     </div>
   );
