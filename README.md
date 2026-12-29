@@ -1,5 +1,8 @@
 # Management
 
+Developed by [Tutela AI Research Labs](https://tutelalabs.ai/) (Tutela Laboratories for Applied
+Artificial Intelligence Research). Contact: support@tutelalabs.com
+
 IT management for a group of sites: devices, device types, locations and places, users with a role per
 location. This is the Laravel + MySQL + Next.js version of [it_handel](https://github.com/YasRam/it_handel).
 

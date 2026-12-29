@@ -1893,3 +1893,8 @@ body, [dir='rtl'] body, .App, [dir='rtl'] .App { font-family: var(--font); color
 .driver-popover.page-guide-rtl { direction: rtl; text-align: right; }
 .driver-popover.page-guide-rtl .driver-popover-close-btn { right: auto; left: 0; }
 .driver-popover.page-guide .driver-popover-title { font-size: 1.05rem; }
+
+/* Developer credit (sign-in page and side menu). */
+.company-credit { margin: 1rem 0 0; font-size: 0.8rem; color: #64748b; text-align: center; }
+.company-credit a { color: inherit; font-weight: 600; }
+.sidebar-footer .company-credit { margin-top: 0.5rem; text-align: start; padding-inline: 0.5rem; }

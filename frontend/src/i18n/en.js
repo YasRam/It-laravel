@@ -891,6 +891,7 @@ const en = {
   'guide.users.table.text': 'Edit a user, give them a role in each location, unlock or disable the account.',
   'guide.users.roles.title': 'Roles',
   'guide.users.roles.text': 'A role is a set of permissions per screen: view, create, edit, delete. Make your own roles here.',
+  'app.developedBy': 'Developed by',
 };
 
 export default en;
