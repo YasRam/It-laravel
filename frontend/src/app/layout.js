@@ -4,6 +4,10 @@ import Providers from './providers';
 export const metadata = {
   title: 'Management',
   description: 'IT management: devices, locations, users',
+  applicationName: 'Management',
+  authors: [{ name: 'Tutela AI Research Labs', url: 'https://tutelalabs.ai/' }],
+  creator: 'Tutela AI Research Labs',
+  publisher: 'Tutela Laboratories for Applied Artificial Intelligence Research',
 };
 
 export default function RootLayout({ children }) {

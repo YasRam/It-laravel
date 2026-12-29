@@ -891,6 +891,7 @@ const ar = {
   'guide.users.table.text': 'عدّل المستخدم، وأعطه دورًا في كل موقع، أو افتح حسابه المقفول أو عطّله.',
   'guide.users.roles.title': 'الأدوار',
   'guide.users.roles.text': 'الدور مجموعة صلاحيات لكل شاشة: عرض وإضافة وتعديل وحذف. أنشئ أدوارك من هنا.',
+  'app.developedBy': 'تطوير',
 };
 
 export default ar;

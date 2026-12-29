@@ -2,6 +2,7 @@
   "name": "frontend",
   "version": "0.1.0",
   "private": true,
+  "author": "Tutela Laboratories for Applied Artificial Intelligence Research <support@tutelalabs.com> (https://tutelalabs.ai/)",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
